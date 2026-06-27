@@ -1,0 +1,5 @@
+# No third-party packages needed!
+# This project uses only Python standard library modules:
+#   - sqlite3   (built-in)
+#   - datetime  (built-in)
+#   - calendar  (built-in)
